@@ -23,9 +23,9 @@ The analysis also showed that AI-generated pictures of people wearing the shirt 
 
 The rights rule is simple: in the UK copyright lasts for the artist's life plus 70 years, so the artist must have died in 1955 or earlier, and the photograph must come from a source with an explicit CC0 or public domain licence. Images come from the National Gallery of Art, the Cleveland Museum of Art, the Rijksmuseum and Wikimedia Commons, about 300,000 records in all.
 
-Nothing lists automatically. The first ingest produced 9,112 candidate artists, ranked by Wikidata sitelinks (the number of Wikipedia languages and other Wikimedia sites with a page about them), and each artist is approved by hand once their death year has been checked across Wikidata and the museums. Works are ranked the same way, so a work with its own Wikipedia articles comes before one without.
+Nothing lists until its artist is approved. The first ingest produced 9,112 candidate artists, ranked by Wikidata sitelinks (the number of Wikipedia languages and other Wikimedia sites with a page about them). An artist is approved once their death year agrees across Wikidata and every museum that holds their work. Works are ranked the same way, so a work with its own Wikipedia articles comes before one without.
 
-Collections such as cats, storms at sea or skulls come from keyword themes matched against titles. Search combines keyword matches with semantic image search: Gemini writes a caption and tags for each image, Workers AI turns them into embeddings, and Vectorize finds the nearest matches. The results are merged by reciprocal rank fusion, with fame as a small boost that reorders close results but never lifts a weak match over a strong one.
+Collections such as Flowers and Plants, Sea and Ships or Japanese Prints come from keyword themes matched against titles, in English and Dutch. Search combines keyword matches with semantic image search, so a search for cats, storms at sea or skulls can find works whose titles say nothing of the kind: Gemini writes a caption and tags for each image, Workers AI turns them into embeddings, and Vectorize finds the nearest matches. The results are merged by reciprocal rank fusion, with fame as a small boost that reorders close results but never lifts a weak match over a strong one.
 
 ## An exact preview
 
@@ -56,7 +56,7 @@ Next.js 16 runs on Cloudflare Workers through OpenNext. The data is in D1, image
 
 Most of the research, specification and code was written with AI coding agents. The specification includes a build contract of about 4,400 lines covering the schema, types, service interfaces, routes and tests, split into work packages that agents could build in parallel. After the build, separate review passes covered security, rights, payments and the user experience, and each produced its own set of fixes. Anything that changed during the build is recorded at the end of the contract. The git history runs from 20 to 23 November.
 
-Some decisions stay with me: each artist is approved by hand, and the rights rules still need a professional check before launch.
+Some decisions stay with me: which artists to approve, and a professional check of the rights rules before launch.
 
 ## Status
 

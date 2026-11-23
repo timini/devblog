@@ -60,4 +60,4 @@ Some decisions stay with me: which artists to approve, and a professional check 
 
 ## Status
 
-The shop is live at [hoitytoity.uk](https://hoitytoity.uk) in Stripe's test mode, so it doesn't take real payments yet. Before launch I still need to activate the Stripe account, connect the Printful store and place one real order.
+The shop is live at [hoitytoity.uk](https://hoitytoity.uk) in Stripe's test mode, so it doesn't take real payments yet. The Printful store is connected, and test orders arrive there as drafts that are never printed. Every push to the repository runs the checks in GitHub Actions and, when they pass, deploys to Cloudflare; the main branch is protected. Before taking real money I still need to move the shop to its production environment with live payments, load the full catalogue there, and place one real order.
